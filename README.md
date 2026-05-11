@@ -10,6 +10,10 @@
 
 ![Demo2](./Screenshot/kbd_demo2.gif)
 
+## 下載
+
+[Release Page](https://github.com/Xiang329/LegacySymbolKeyboard/releases/download/1.0/LegacySymbolKeyboard.zip)
+
 ## 系統需求
 
 [.NET Framework 4.8]
